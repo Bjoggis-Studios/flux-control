@@ -14,7 +14,7 @@ metadata:
   namespace: flux-system
 spec:
   imageRepositoryRef:
-    name: freshrss/freshrss
+    name: freshrss
   policy:
     semver:
       range: 'v1.x.x'
