@@ -13,7 +13,7 @@ spec:
         autoscaling.knative.dev/target: "200"
     spec:
       containers:
-        - image: bjoggis/jonasandersen-admin:v96 # {"$imagepolicy": "flux-system:jonasandersen-admin"}
+        - image: bjoggis/jonasandersen-admin:v97 # {"$imagepolicy": "flux-system:jonasandersen-admin"}
           ports:
             - containerPort: 8080
           env:
